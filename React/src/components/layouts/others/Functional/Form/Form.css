@@ -1,0 +1,4 @@
+.form { background:#fff; border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:8px; }
+.form input, .form textarea { width:100%; padding:10px; border:1px solid #e5e7eb; border-radius:8px; }
+.form label { display:flex; flex-direction:column; gap:6px; font-weight:600; }
+.err { color:#ef4444; }

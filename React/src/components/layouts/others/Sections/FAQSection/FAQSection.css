@@ -1,0 +1,4 @@
+.faq-list { max-width: 800px; margin: 0 auto; }
+.faq-item { background:#fff; border-radius:12px; box-shadow: 0 4px 12px rgba(0,0,0,.06); padding:16px; margin-bottom:12px; }
+.faq-q { background:none; border:none; width:100%; text-align:left; font-size:1rem; cursor:pointer; padding:0; }
+.faq-a { margin-top:8px; color:#374151; }

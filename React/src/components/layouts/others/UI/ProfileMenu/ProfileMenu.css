@@ -1,0 +1,6 @@
+.profile { position:relative; display:inline-block; }
+.avatar { background:#fff; border:1px solid #e5e7eb; border-radius:999px; padding:2px; cursor:pointer; }
+.avatar img { display:block; border-radius:999px; }
+.menu { position:absolute; right:0; top:110%; background:#fff; border:1px solid #e5e7eb; border-radius:12px; box-shadow:0 12px 30px rgba(0,0,0,.08); min-width:180px; padding:8px; display:flex; flex-direction:column; }
+.menu a { padding:10px 12px; border-radius:8px; }
+.menu a:hover { background:#f3f4f6; }

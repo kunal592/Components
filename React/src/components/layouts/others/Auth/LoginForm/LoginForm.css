@@ -1,0 +1,2 @@
+.auth { background:#fff; border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:10px; max-width:420px; }
+.auth input { padding:10px; border:1px solid #e5e7eb; border-radius:10px; }

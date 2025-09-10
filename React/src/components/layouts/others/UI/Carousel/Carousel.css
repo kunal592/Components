@@ -1,0 +1,10 @@
+.carousel { position:relative; height:280px; border-radius:16px; overflow:hidden; }
+.slide { position:absolute; inset:0; background-size:cover; background-position:center; opacity:0; transition:opacity .6s ease; }
+.slide.active { opacity:1; }
+.overlay { position:absolute; inset:0; background: linear-gradient(0deg, rgba(0,0,0,.45), rgba(0,0,0,.15)); display:flex; flex-direction:column; justify-content:flex-end; padding:16px; color:#fff; }
+.nav { position:absolute; top:50%; transform:translateY(-50%); background:rgba(17,24,39,.6); color:#fff; border:none; width:36px; height:36px; border-radius:50%; cursor:pointer; }
+.nav.prev { left:10px; } .nav.next { right:10px; }
+.dots { position:absolute; bottom:10px; left:0; right:0; display:flex; justify-content:center; gap:6px; }
+.dot { width:8px; height:8px; border-radius:999px; border:none; background:#e5e7eb; opacity:.8; }
+.dot.on { background:#4f46e5; opacity:1; }
+@media (max-width: 768px){ .carousel { height:220px; } }

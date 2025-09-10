@@ -1,0 +1,4 @@
+.contact { background:#fff; border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:10px; }
+.contact .row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.contact input, .contact textarea { padding:10px; border:1px solid #e5e7eb; border-radius:10px; width:100%; }
+@media (max-width: 640px){ .contact .row { grid-template-columns:1fr; } }

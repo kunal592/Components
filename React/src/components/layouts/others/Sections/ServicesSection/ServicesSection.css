@@ -1,0 +1,2 @@
+.services-grid { display:grid; gap:16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.service-card { background:#fff; padding:20px; border-radius:12px; box-shadow: 0 4px 12px rgba(0,0,0,.06); }

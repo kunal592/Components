@@ -1,0 +1,6 @@
+.toast-wrap { position:fixed; right:16px; bottom:16px; display:flex; flex-direction:column; gap:10px; z-index:1000; }
+.toast { background:#111827; color:#fff; padding:12px 14px; border-radius:12px; box-shadow: 0 10px 30px rgba(0,0,0,.2); cursor:pointer; }
+.toast.success { background:#10b981; }
+.toast.warning { background:#f59e0b; }
+.toast .desc { font-size:.9rem; opacity:.95; }
+@media (max-width: 480px){ .toast-wrap { left:16px; right:16px; } }

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import '..styles/Signup.css';
+// import '..styles/Signup.css';
 
 const Signup = ({ onSwitchToLogin, onSignupSuccess }) => {
   const [formData, setFormData] = useState({
